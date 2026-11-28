@@ -18,21 +18,21 @@
     gtag('js', new Date());
     gtag('config', GA_ID);
     document.addEventListener('click', function(e) {
-      var a = e.target && e.target.closest ? e.target.closest('a[href*="booth.pm"]') : null;
+      var a = e.target && e.target.closest ? e.target.closest('a[href*="booth.pm"]:not([href*="/search"])') : null;
       if (!a) return;
       gtag('event', 'booth_click', { link_url: a.href, link_id: a.id || '', link_text: (a.textContent || '').trim().slice(0, 40) });
     });
   })();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="イラスト依頼・コミッションの料金表を無料で画像に。メニューと価格、見本イラスト、オプション、納期・支払い方法・NG事項を入れるだけで、X・Instagram向け1080&#215;1350や縦長のPNGを作成。画像の説明文(ALT)も自動で作れます。料金表に書く項目の解説つき・登録不要。">
+<meta name="description" content="イラスト依頼・コミッションの料金表を無料で画像に。メニューと価格、見本イラスト、オプション、納期・支払い方法・NG事項を入れるだけで、X・Instagram向け1080&#215;1350や縦長のPNGを作成。画像の説明文(ALT)も自動で作れます。料金表に書く項目の解説と、アイコン・立ち絵・一枚絵・Live2Dの依頼の相場の目安(出典つき)も載せています。登録不要。">
 <link rel="canonical" href="https://uuhai0625.github.io/illust-price-list/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:title" content="イラスト料金表メーカー(コミッション・依頼の料金表を画像で作成・登録不要・無料)">
-<meta property="og:description" content="イラスト依頼・コミッションの料金表を無料で画像に。メニューと価格、見本イラスト、オプション、納期・支払い方法・NG事項を入れるだけで、X・Instagram向け1080&#215;1350や縦長のPNGを作成。画像の説明文(ALT)も自動で作れます。料金表に書く項目の解説つき・登録不要。">
+<meta property="og:title" content="イラスト料金表メーカー(依頼の相場の目安つき・コミッションの料金表を画像で作成・無料)">
+<meta property="og:description" content="イラスト依頼・コミッションの料金表を無料で画像に。メニューと価格、見本イラスト、オプション、納期・支払い方法・NG事項を入れるだけで、X・Instagram向け1080&#215;1350や縦長のPNGを作成。画像の説明文(ALT)も自動で作れます。料金表に書く項目の解説と、アイコン・立ち絵・一枚絵・Live2Dの依頼の相場の目安(出典つき)も載せています。登録不要。">
 <meta property="og:url" content="https://uuhai0625.github.io/illust-price-list/">
-<title>イラスト料金表メーカー(コミッション・依頼の料金表を画像で作成・登録不要・無料)</title>
+<title>イラスト料金表メーカー(依頼の相場の目安つき・コミッションの料金表を画像で作成・無料)</title>
 <style>
   :root {
     --bg: #f6f4f8;
@@ -92,6 +92,13 @@
   .thumbbtn img { width: 34px; height: 34px; object-fit: cover; border-radius: 4px; }
   .guide dt { font-weight: bold; font-size: .88rem; margin-top: 8px; }
   .guide dd { margin: 2px 0 0; font-size: .84rem; color: var(--muted); }
+  .souba-wrap { overflow-x: auto; }
+  .souba { width: 100%; border-collapse: collapse; font-size: .84rem; table-layout: fixed; }
+  .souba caption { text-align: left; font-size: .84rem; color: var(--muted); padding-bottom: 6px; }
+  .souba th, .souba td { border-bottom: 1px solid var(--border); padding: 8px 4px; overflow-wrap: anywhere; text-align: left; vertical-align: top; }
+  .souba thead th { font-size: .8rem; color: var(--muted); }
+  .souba-notes { margin: 10px 0 0; padding-left: 1.2rem; font-size: .84rem; color: var(--muted); }
+  .souba-notes li { margin: 4px 0; }
 
   .btn-row { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
   .btn { min-height: 44px; padding: 9px 16px; border-radius: 8px; font-size: .88rem; cursor: pointer; border: 1px solid var(--field-border); background: #fff; color: var(--text); font-family: inherit; }
@@ -122,8 +129,8 @@
   }
 </style>
 <!--ANSHIN_CSS_START--><style>:root{--anshin-w:968px;--anshin-pad:16px}.anshin-strip,.anshin{box-sizing:border-box;width:min(var(--anshin-w),calc(100% - 2 * var(--anshin-pad)));margin-left:auto;margin-right:auto}.anshin-strip{list-style:none;margin-top:10px;margin-bottom:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:.8rem;line-height:1.5}.anshin-strip li{display:inline-flex;align-items:center;gap:4px;padding:3px 10px;border:1px solid rgba(20,120,90,.45);border-radius:999px;background:rgba(20,120,90,.07)}.anshin-strip li.anshin-more{border:0;background:none;padding:3px 2px}.anshin-strip a,.anshin a{color:inherit}.anshin{margin-top:18px;margin-bottom:18px;padding:14px 18px;border:1px solid rgba(20,120,90,.45);border-radius:10px;background:rgba(20,120,90,.05);font-size:.86rem;line-height:1.7}.anshin h2{font-size:1rem;margin:0 0 6px}.anshin p{margin:0 0 6px}.anshin ul{margin:0;padding-left:1.2em}.anshin li{margin:3px 0}.anshin details{margin-top:6px}.anshin summary{cursor:pointer;font-weight:bold}.anshin .anshin-meta{margin:8px 0 0;font-size:.8rem;opacity:.85}@media print{.anshin,.anshin-strip{display:none!important}}</style><!--ANSHIN_CSS_END-->
-<!--UPSELL_CSS_START--><style>.upsell-top{box-sizing:border-box;width:min(var(--anshin-w,880px),calc(100% - 2 * var(--anshin-pad,16px)));margin:12px auto 0;font-size:.85rem;line-height:1.6}.upsell-top a{color:inherit}.upsell-assure{list-style:none;margin:12px 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:6px 8px;font-size:.8rem;line-height:1.5}.upsell-assure li{padding:3px 10px;border:1px solid rgba(20,120,90,.45);border-radius:12px;background:rgba(20,120,90,.06)}.upsell-terms{margin:8px 0 0;font-size:.78rem;line-height:1.6;opacity:.85}.upsell-toast{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:9999;box-sizing:border-box;width:min(520px,calc(100% - 24px));padding:14px 56px 14px 16px;border-radius:12px;background:#fff;color:#222;border:1px solid #c9c2d6;box-shadow:0 6px 24px rgba(0,0,0,.18);font-size:.88rem;line-height:1.6}.upsell-toast p{margin:0 0 6px;font-weight:bold}.upsell-toast ul{margin:0 0 10px;padding-left:1.2em}.upsell-toast li{margin:2px 0}.upsell-toast .upsell-note{display:block;margin-top:6px;font-size:.75rem;color:#555}.upsell-toast .upsell-go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:#c9283e;color:#fff;font-weight:bold;text-decoration:none}.upsell-toast .upsell-go:focus-visible,.upsell-toast .upsell-x:focus-visible{outline:3px solid #2560c4;outline-offset:2px}.upsell-toast .upsell-x{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;border-radius:8px;background:transparent;color:#555;font-size:1.3rem;line-height:1;cursor:pointer}.upsell-inline{white-space:nowrap;color:inherit;text-decoration:underline;text-underline-offset:2px}@media print{.upsell-top,.upsell-assure,.upsell-terms,.upsell-toast,.upsell-inline{display:none!important}}</style><!--UPSELL_CSS_END-->
-<!--JSONLD_START--><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"イラスト料金表メーカー","url":"https://uuhai0625.github.io/illust-price-list/","description":"イラスト依頼・コミッションの料金表を無料で画像に。メニューと価格、見本イラスト、オプション、納期・支払い方法・NG事項を入れるだけで、X・Instagram向け1080×1350や縦長のPNGを作成。画像の説明文(ALT)も自動で作れます。料金表に書く項目の解説つき・登録不要。","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ja","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"uuhai0625","url":"https://uuhai0625.github.io/"}}</script><!--JSONLD_END-->
+<!--UPSELL_CSS_START--><style>.upsell-top{box-sizing:border-box;width:min(var(--anshin-w,880px),calc(100% - 2 * var(--anshin-pad,16px)));margin:12px auto 0;font-size:.85rem;line-height:1.6}.upsell-top a{color:inherit}.upsell-assure{list-style:none;margin:12px 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:6px 8px;font-size:.8rem;line-height:1.5}.upsell-assure li{padding:3px 10px;border:1px solid rgba(20,120,90,.45);border-radius:12px;background:rgba(20,120,90,.06)}.upsell-terms{margin:8px 0 0;font-size:.78rem;line-height:1.6;opacity:.85}.upsell-toast{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:9999;box-sizing:border-box;width:min(520px,calc(100% - 24px));padding:14px 56px 14px 16px;border-radius:12px;background:#fff;color:#222;border:1px solid #c9c2d6;box-shadow:0 6px 24px rgba(0,0,0,.18);font-size:.88rem;line-height:1.6}.upsell-toast p{margin:0 0 6px;font-weight:bold}.upsell-toast ul{margin:0 0 10px;padding-left:1.2em}.upsell-toast li{margin:2px 0}.upsell-toast .upsell-note{display:block;margin-top:6px;font-size:.75rem;color:#555}.upsell-toast .upsell-go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;background:#c9283e;color:#fff;font-weight:bold;text-decoration:none}.upsell-toast.upsell-calm .upsell-go{background:#3f4a63}.upsell-toast .upsell-go:focus-visible,.upsell-toast .upsell-x:focus-visible{outline:3px solid #2560c4;outline-offset:2px}.upsell-toast .upsell-x{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;border-radius:8px;background:transparent;color:#555;font-size:1.3rem;line-height:1;cursor:pointer}.upsell-inline{white-space:nowrap;color:inherit;text-decoration:underline;text-underline-offset:2px}@media print{.upsell-top,.upsell-assure,.upsell-terms,.upsell-toast,.upsell-inline{display:none!important}}</style><!--UPSELL_CSS_END-->
+<!--JSONLD_START--><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"イラスト料金表メーカー","url":"https://uuhai0625.github.io/illust-price-list/","description":"イラスト依頼・コミッションの料金表を無料で画像に。メニューと価格、見本イラスト、オプション、納期・支払い方法・NG事項を入れるだけで、X・Instagram向け1080×1350や縦長のPNGを作成。画像の説明文(ALT)も自動で作れます。料金表に書く項目の解説と、アイコン・立ち絵・一枚絵・Live2Dの依頼の相場の目安(出典つき)も載せています。登録不要。","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"ja","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"author":{"@type":"Person","name":"uuhai0625","url":"https://uuhai0625.github.io/"}}</script><!--JSONLD_END-->
 </head>
 <body>
 
@@ -222,6 +229,30 @@
     </div>
     <div class="status" id="outStatus" role="status" style="text-align:center;"></div>
     <p class="fine">Xに画像を投稿するときは「説明を追加」に、コピーした説明文を貼ると、読み上げを使う人にも料金が伝わります(Xの画像説明は1,000文字まで)。</p>
+  </section>
+
+  <section class="card" id="souba">
+    <h2>イラスト依頼の相場の目安(2026年11月時点)</h2>
+    <p class="desc">料金を決めるときの参考に、依頼サービスの出品価格を数えました。絵柄・描き込み・実績で何倍も変わるので、「この値段にしなければいけない」ものではありません。</p>
+    <div class="souba-wrap">
+    <table class="souba">
+      <caption>ココナラの出品の基本価格(オプション前)の分布</caption>
+      <thead><tr><th scope="col">種類</th><th scope="col">いちばん多い価格帯</th><th scope="col">出品の半分が入る範囲</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">SNSアイコン</th><td>3,000〜4,999円</td><td>3,000円未満〜1万円未満</td></tr>
+        <tr><th scope="row">デフォルメ・ちびキャラ</th><td>3,000〜4,999円</td><td>3,000円未満〜1万円未満</td></tr>
+        <tr><th scope="row">立ち絵</th><td>5,000〜9,999円</td><td>3,000円〜2万円未満</td></tr>
+        <tr><th scope="row">背景ありの一枚絵</th><td>5,000〜9,999円</td><td>3,000円〜2万円未満</td></tr>
+        <tr><th scope="row">Live2D用のパーツ分け</th><td>2万〜49,999円</td><td>1万円〜10万円未満</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <ul class="souba-notes">
+      <li>数え方: 2026年11月29日に、ココナラでそれぞれの言葉(「アイコン イラスト」「ちびキャラ」「立ち絵」「一枚絵 背景」「Live2D パーツ分け」)で探し、価格の上限を変えて件数を数えました。「いちばん多い価格帯」は出品を安い順に並べた真ん中が入る帯、「半分が入る範囲」は真ん中の50%が入る範囲です。出品の開始価格なので、実際に払われた額ではありません。関係のない出品も少し混ざり、Live2Dにはモデリング込みの出品も入っています。</li>
+      <li>実際に払われた額の例: Skebでは、イラストの平均承認金額は約12,000円(種類をまとめた平均、<a href="https://lp.skeb.jp/creator" target="_blank" rel="noopener">Skeb公式のクリエイターガイドライン</a>)。Skebは商用利用・リテイクができないなど、サービスごとに決まりが違います。</li>
+      <li>上乗せの目安の例: 商用利用や実績公開NGは制作費の20〜50%増し、著作権の譲渡は2倍〜(<a href="https://coconala.com/magazine/424" target="_blank" rel="noopener">ココナラマガジン、2026年3月</a>)。決まった基準はなく、描く人によって違います。</li>
+      <li>始めたばかりの人の安い出品も多く含まれます。使い道・修正の回数・権利は、依頼の前に取り決めておくと安心です。</li>
+    </ul>
   </section>
 
   <section class="card" id="guide">
@@ -702,7 +733,7 @@
   var buy = document.getElementById("buyLink");
   var pro = document.getElementById("pro-section");
   if (!buy || !pro) return;
-  var FEATS = [];
+  var FEATS = [], CALM = false;
   var path = location.pathname.replace(/index\.html$/, "");
   var KEY_CLOSED = "upsell_closed_until:" + path, KEY_SHOWN = "upsell_shown:" + path;
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
@@ -750,14 +781,15 @@
     shown = true;
     sess(KEY_SHOWN, "1");
     var box = document.createElement("aside");
-    box.className = "upsell-toast";
+    box.className = "upsell-toast" + (CALM ? " upsell-calm" : "");
     box.setAttribute("aria-label", "買い切り版のご案内");
     box.setAttribute("aria-live", "polite");
     document.body.appendChild(box);
     var p = document.createElement("p");
-    p.textContent = trigger === "limit"
+    p.textContent = trigger === "limit" && CALM ? "件数が多いときは、パソコン用の買い切り版(¥100・税込)で続けられます:"
+      : trigger === "limit"
       ? "この先は買い切り版の機能です。パソコン用の買い切り版(¥100・税込)なら:"
-      : "うまくできましたか? パソコン用の買い切り版(¥100・税込)なら、さらに:";
+      : CALM ? "件数が多いときや、香典返しの準備をまとめたいときのために、パソコン用の買い切り版(¥100・税込)もあります:" : "うまくできましたか? パソコン用の買い切り版(¥100・税込)なら、さらに:";
     var ul = document.createElement("ul");
     list.forEach(function (t) { var li = document.createElement("li"); li.textContent = t; ul.appendChild(li); });
     var a = document.createElement("a");
